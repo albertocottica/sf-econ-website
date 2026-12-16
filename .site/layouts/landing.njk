@@ -1,13 +1,16 @@
 ---
 layout: base.njk
 ---
-<section class="hero"><div class="wrap">
-  <div>
+{# ===== HERO — keeps the existing simulator iframe ===== #}
+<section class="hero" id="hero"><div class="wrap">
+  <div class="hero-text">
     <div class="eyebrow">{{ eyebrow }}</div>
     <h1>{{ hero_title }}</h1>
     <p class="lede">{{ hero_lede }}</p>
-    <ul>{% for p in hero_points %}<li>{{ p }}</li>{% endfor %}</ul>
-    <div class="btns"><a class="btn" href="{{ '/models/linden-cove/' | rel(page.url) }}">What is this?</a><a class="btn alt" href="mailto:{{ site.contact }}?subject=Getting%20in%20touch">Get in touch</a></div>
+    <div class="btns">
+      <a class="btn alt" href="{{ '/models/linden-cove/' | rel(page.url) }}">About Linden Cove</a>
+
+    </div>
   </div>
   <div class="fig" id="figbox">
     <iframe id="fig" title="{{ site.town_name }}, a small town you can run" loading="eager"></iframe>
@@ -20,7 +23,7 @@ layout: base.njk
   </div>
 </div>
 <details class="townbar" id="run">
-  <summary><span class="ttitle">Linden Cove</span><span class="thint">- Model Active - Click to run the town!</span></summary>
+  <summary><span class="ttitle">{{ site.town_name }}</span><span class="thint">- Model Active - Click to run the town!</span></summary>
   <div class="deck-inner">
     <h2 class="vh">Run the town controls</h2>
     <div class="deck-grid">
@@ -83,82 +86,196 @@ layout: base.njk
 </details>
 </section>
 
-<section class="provoke" id="why" aria-label="Why the Lab exists"><div class="wrap pgrid">
-  <div class="ptxt">
-    <div class="eyebrow">Why we exist</div>
-    <div class="ptext">{{ 'copy/opening-provocation.md' | noteBody(page.url) | safe }}</div>
-    <p class="pcta"><a class="btn alt" href="#method">See how we work</a></p>
-  </div>
-  <figure class="pfig"><img src="{{ 'assets/img/solarpunk-town.svg' | rel(page.url) }}" alt="A solarpunk town in balance, with green roofs, solar panels, a wind turbine, a tram, a pond and allotment beds" width="760" height="520" loading="lazy"><figcaption>The same town, with the loops closed</figcaption></figure>
-</div></section>
+{# ===== OUR COMMITMENTS — 5 pillars, vertical stack ===== #}
+<section class="pillars"><div class="wrap">
+  <h2 id="pillars">Our commitments</h2>
+  <a name="pillars" id="pillars" class="anchor-spacer"></a>
+  <p class="pillars-sub">These are the principles that shape how we work with every place — and how we expect to be treated in return.</p>
+  <div class="pillars-grid">
 
-<section class="funders" id="funders" aria-label="Funders and partners"><div class="wrap">
-  {% for group in [{ label: 'Funded by', items: funders.funders }, { label: 'With', items: funders.partners }] %}
-  <div class="fgroup"><div class="eyebrow">{{ group.label }}</div><ul>
-    {% for f in group.items %}{% set logo = f.id | funderLogo %}
-    <li><a href="{{ f.url }}" rel="noopener" title="{{ f.name }}">{% if logo %}<img src="{{ ('assets/funders/' + logo) | rel(page.url) }}" alt="{{ f.name }}" loading="lazy">{% if f.wordmark %}<span class="wordmark">{{ f.wordmark }}</span>{% endif %}{% else %}<span class="fname">{{ f.name }}</span>{% endif %}</a></li>
-    {% endfor %}
-  </ul></div>
-  {% endfor %}
-</div></section>
-
-<section class="method" id="method" aria-label="How we work with a place"><div class="wrap">
-  <div class="mname">{{ 'copy/process-name.md' | noteBody(page.url) | safe }}</div>
-  <div class="mfig">
-    <svg id="msvg" viewBox="-30 -10 1300 600" role="img" aria-label="Flowchart: a place chooses its economy"></svg>
-    <div class="mbar">
-      <button type="button" id="mplay" class="mbtn" aria-pressed="true">Pause</button>
-      <button type="button" id="mreplay" class="mbtn alt">Replay</button>
-      <span class="mprog" id="mprogress" aria-live="polite"></span>
+    <div class="pillar">
+      <div class="pillar-icon"><img src="{{ 'assets/img/icons/alien_white.png' | rel(page.url) }}" alt="Alien"></div>
+      <div class="pillar-body">
+        <h3>Science fiction as a thinking tool</h3>
+        <p>We cannot build what we cannot imagine. We use science fiction writing, speculative design, and card games to help communities vividly imagine alternative economic futures — before committing to them.</p>
+      </div>
     </div>
-    <div class="mcap">
-      <a class="btn alt" href="{{ '/method/' | rel(page.url) }}">Learn more about our methods</a>
+
+    <div class="pillar">
+      <div class="pillar-icon"><img src="{{ 'assets/img/icons/rocket_launch_white.png' | rel(page.url) }}" alt="Rocket"></div>
+      <div class="pillar-body">
+        <h3>Nothing for communities without communities</h3>
+        <p>Economic transformation is a journey that can only succeed when undertaken together. We use advanced participatory methods to help everyone engage with the ideas being proposed — and with one another.</p>
+      </div>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-icon"><img src="{{ 'assets/img/icons/black_hole_white.png' | rel(page.url) }}" alt="Black Hole"></div>
+      <div class="pillar-body">
+        <h3>Place-awareness</h3>
+        <p>Everywhere is different. Local economies have much to teach each other, but not every solution will work in every situation. We chose to develop our practice starting from the city of Messina, in Sicily — a local economy with the darkness of structurally high unemployment and NEET rates, and the streaks of light of a strong local social economy cluster.</p>
+      </div>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-icon"><img src="{{ 'assets/img/icons/galaxy_white.png' | rel(page.url) }}" alt="Galaxy"></div>
+      <div class="pillar-body">
+        <h3>Bold in imagination, prudent in managing risk</h3>
+        <p>We prototype anything we can: build computational models, run simulations, and create playable prototypes. A simulation is the cheapest place to fail — so places can test bold ideas risk-free.</p>
+      </div>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-icon"><img src="{{ 'assets/img/icons/neptune_white.png' | rel(page.url) }}" alt="Neptune"></div>
+      <div class="pillar-body">
+        <h3>Plugged into the global conversation</h3>
+        <p>We connect local work to the greater story of how the world is rethinking economics — from complexity economics, to wellbeing economies and new financial models. Your local experiment is part of a global movement that is eager to learn from you.</p>
+      </div>
+    </div>
+
+  </div>
+</div></section>
+
+{# ===== HOW WE WORK — 5-step flow ===== #}
+<section class="how"><div class="wrap">
+  <h2 id="how">How we work with a place</h2>
+  <a name="how" id="how" class="anchor-spacer"></a>
+  <p class="how-intro">Our process — <em>generative ethnography</em> — combines complexity economics, speculative futures, and community-building into a cycle of imagination, testing, and choice.</p>
+  <div class="flow">
+    <div class="step">
+      <div class="step-num">01</div>
+      <h4>Listen</h4>
+      <p>We start with what a place already feels: depopulation, a closing hospital, rents that eat half every wage.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">02</div>
+      <h4>Model</h4>
+      <p>Credible options become computational models, rigorously simulated on a digital twin of the place.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">03</div>
+      <h4>Fictionalize</h4>
+      <p>Viable options branch into stories — 2050, told through the lives of people living under those rules.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">04</div>
+      <h4>Deliberate</h4>
+      <p>Mayors, officials, residents make their choices. Stories go back to the community that will live them.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">05</div>
+      <h4>Iterate</h4>
+      <p>Cycle by cycle, we cull dead options and help people choose the futures they want — and the roads to get there.</p>
     </div>
   </div>
 </div></section>
 
-<section class="s" id="work"><div class="wrap">
-  <div class="eyebrow">Our work</div>
-  <h2>Places, models and stories we have built</h2>
-  <p class="lead">Real places, real plans and invented futures. Each one says what we did and what it showed, and links to the original.</p>
-  <div class="cards">
-    {% for n in vault.featured %}
-    <a class="card" href="{{ n.url | rel(page.url) }}">
-      {% if n.type == 'work' %}<div class="wimg">{{ n.rel | workImage | safe }}</div>{% endif %}
-      <div class="meta"><span class="pill">{{ n.kind or n.type }}</span><span>{{ n.period or (n.start | year) }}</span></div>
-      <h3>{{ n.title }}</h3><p>{{ n.summary }}</p>
-      <div class="meta"><span class="pill {{ n.stage }}">{{ n.stage }}</span></div>
+{# ===== FOUR WAYS TO WORK WITH US — offers grid ===== #}
+<section class="offers"><div class="wrap">
+  <h2 id="offers">Four ways to work with us</h2>
+  <a name="offers" id="offers" class="anchor-spacer"></a>
+  <p class="offers-sub">Each format has been tried on real ground first. We don't experiment on your city — we learn from ours.</p>
+  <div class="offers-grid">
+
+    <div class="offer">
+      <h3><img class="icon" src="{{ 'assets/img/icons/rocket_launch_blue.png' | rel(page.url) }}" alt="Rocket"> Workshops</h3>
+      <p>Economists, writers, and residents in one room — building a scenario from the place's own data. In Messina 2024, policymakers and writers spent four days building a near-future economy, producing <em>The Great Retrofit</em>, a costed plan to retrofit 60,000 homes.</p>
+      <p class="for">For: city councils, development agencies</p>
+    </div>
+
+    <div class="offer">
+      <h3><img class="icon" src="{{ 'assets/img/icons/black_hole_blue.png' | rel(page.url) }}" alt="Black Hole"> Research &amp; Futures</h3>
+      <p>Rapid computational simulation, large-scale ethnography, and science fiction narratives to explore futures that top-down averages cannot demonstrate. In Colombo, a one-to-one city replica let the team test a 2.78 trillion rupee transport plan.</p>
+      <p class="for">For: ministries, research institutions</p>
+    </div>
+
+    <div class="offer">
+      <h3><img class="icon" src="{{ 'assets/img/icons/neptune_blue.png' | rel(page.url) }}" alt="Neptune"> Leadership Retreats</h3>
+      <p>A few days for a council or ministry to run the model of its own problem and live in the story. The 2024 Messina residency had mayors and civil servants as the largest share of the room.</p>
+      <p class="for">For: mayors, senior civil servants</p>
+    </div>
+
+    <div class="offer">
+      <h3><img class="icon" src="{{ 'assets/img/icons/alien_blue.png' | rel(page.url) }}" alt="Alien"> School of Complexity Economics</h3>
+      <p>A week-long residential school for policymakers and place leaders: bold economic ideas, science fiction, and hands-on simulation. The School of Future Places is scheduled for October 2027 in Sicily.</p>
+      <p class="for">For: place leaders, development professionals</p>
+    </div>
+
+  </div>
+</div></section>
+
+{# ===== PROOF: WORK THAT'S ALREADY HAPPENED ===== #}
+<section class="work"><div class="wrap">
+  <h2 id="work-preview">Proof: work that's already happened</h2>
+  <a name="work-preview" id="work-preview" class="anchor-spacer"></a>
+  <p class="work-sub">Real places, real plans, invented futures. A few highlights — <a href="{{ '/work/' | rel(page.url) }}">see all our work</a>.</p>
+  <div class="work-grid">
+
+    <a class="work-card" href="{{ '/work/2024-05-science-fiction-economics-residency-in-messina/' | rel(page.url) }}">
+      <span class="tag">Place-based</span>
+      <h3>Messina Residency</h3>
+      <p>Policymakers, economists, and writers spent four days in Messina building a near-future economy — producing a costed plan to retrofit 60,000 homes.</p>
+      <div class="meta">May 2024 · Sicily</div>
     </a>
-    {% endfor %}
+
+    <a class="work-card" href="{{ '/work/2021-11-witness/' | rel(page.url) }}">
+      <span class="tag">Participatory tool</span>
+      <h3>Witness</h3>
+      <p>An open-source card game about governing an imaginary society through crises — pandemic, market crash, political upheaval. Anyone can play it.</p>
+      <div class="meta">2021–ongoing · Open source</div>
+    </a>
+
+    <a class="work-card" href="{{ '/work/2025-03-the-great-retrofit-world/' | rel(page.url) }}">
+      <span class="tag">Narrative</span>
+      <h3>The Great Retrofit</h3>
+      <p>A residency group wrote a 2050 Messina: a costed plan covering financing, rent caps, land trusts, and the people each policy displaces.</p>
+      <div class="meta">Mar 2025 · Fictional future</div>
+    </a>
+
   </div>
-  <p style="margin-top:22px"><a class="btn alt" href="{{ '/work/' | rel(page.url) }}">See all our work</a></p>
+  <p style="text-align:center;margin-top:28px;"><a class="btn alt" href="{{ '/work/' | rel(page.url) }}">See all our work</a></p>
 </div></section>
 
-<section class="s alt" id="heritage"><div class="wrap">
-  <div class="eyebrow">Where our ideas come from</div>
-  <h2>A short family tree</h2>
-  <p class="lead">Economists, city thinkers, game designers and writers whose ideas we build on.</p>
-  <div id="treeTeaser" aria-label="Heritage overview"></div>
-  <p style="margin-top:18px"><a class="btn alt" href="{{ '/heritage/' | rel(page.url) }}">Explore the full tree</a></p>
-</div></section>
-
-<section class="s" id="join"><div class="wrap">
-  <h2>Let's work together!</h2>
-  <p class="lead">Workshops, research partnerships, leadership retreats and a school: four ways to put the Lab to work on a problem your place cares about.</p>
-  <p style="margin-top:26px"><a class="btn" href="mailto:{{ site.contact }}?subject=Working%20with%20the%20Lab">Write to us</a></p>
-</div></section>
-
-<section class="s alt" id="people"><div class="wrap">
-  <div class="eyebrow">The people</div>
-  <h2>Model builders, narrative weavers and agitators</h2>
-  <div class="people">
-    {% for p in vault.people %}<a class="person" href="{{ p.url | rel(page.url) }}">{% if p.data.photo %}<img class="avatar" src="{{ p.data.photo | rel(page.url) }}" alt="" width="52" height="52" loading="lazy">{% else %}<span class="avatar mono">{{ p.title | first }}</span>{% endif %}<span><strong>{{ p.title }}</strong><small>{{ p.data.headline or p.role }}</small></span></a>{% endfor %}
+{# ===== THE TEAM ===== #}
+<section class="people"><div class="wrap">
+  <h2 id="people">The team</h2>
+  <a name="people" id="people" class="anchor-spacer"></a>
+  <div class="people-row">
+    <a class="person" href="{{ '/people/alberto-cottica/' | rel(page.url) }}">
+      <div class="person-avatar" style="background:var(--accent-light);color:var(--accent);">AC</div>
+      <div class="person-info"><strong>Alberto Cottica</strong><small>Economist · Edgeryders</small></div>
+    </a>
+    <a class="person" href="{{ '/people/j-m-applegate/' | rel(page.url) }}">
+      <div class="person-avatar" style="background:var(--accent-light);color:var(--accent);">JA</div>
+      <div class="person-info"><strong>J M Applegate</strong><small>Model builder · CASAS, ASU</small></div>
+    </a>
+    <a class="person" href="{{ '/people/azzurra-spirito/' | rel(page.url) }}">
+      <div class="person-avatar" style="background:var(--accent-light);color:var(--accent);">AS</div>
+      <div class="person-info"><strong>Azzurra Spirito</strong><small>Designer · transformative innovation</small></div>
+    </a>
+    <a class="person" href="{{ '/people/yudhanjaya-wijeratne/' | rel(page.url) }}">
+      <div class="person-avatar" style="background:var(--accent-light);color:var(--accent);">YW</div>
+      <div class="person-info"><strong>Yudhanjaya Wijeratne</strong><small>Writer · data scientist</small></div>
+    </a>
   </div>
-  <p style="margin-top:24px"><a class="btn alt" href="{{ '/people/' | rel(page.url) }}">Meet the team</a></p>
+  <p style="text-align:center;margin-top:24px;">
+    <a class="btn alt" href="{{ '/people/' | rel(page.url) }}">Meet the full team</a>
+    <a class="btn alt" href="{{ '/heritage/' | rel(page.url) }}">Elders</a>
+  </p>
+</div></section>
+
+{# ===== FINAL CTA ===== #}
+<section class="cta"><div class="wrap">
+  <h2 id="cta">Ready to transform your local economy?</h2>
+  <a name="cta" id="cta" class="anchor-spacer"></a>
+  <p>Write to us and tell us about your place. We'll tell you what we can do together.</p>
+  <a class="btn" href="mailto:hello@scifieconomicslab.net">hello@scifieconomicslab.net</a>
 </div></section>
 
 {% block scripts %}
 <script id="site-data" type="application/json">{{ { ticker: tickerData, method: method, heritage: heritage, town: site.town_name } | json | safe }}</script>
+<script id="palettes-data" type="application/json">{{ palettes | json | safe }}</script>
+<script src="{{ page.url | root }}assets/js/palette.js?v={{ build }}" data-root="{{ page.url | root }}" defer></script>
 <script src="{{ page.url | root }}assets/js/model.js?v={{ build }}" defer></script>
 <script src="{{ page.url | root }}assets/js/ticker.js?v={{ build }}" defer></script>
 <script src="{{ page.url | root }}assets/js/sim-ui.js?v={{ build }}" defer></script>

@@ -1,5 +1,5 @@
 {
-  "default": "civic",
+  "default": "scifi-blue",
   "palettes": [
     {
       "id": "civic",
@@ -179,6 +179,51 @@
         "street": "#9aa0a0",
         "sun": "#ffd64a",
         "crop": "#7bb84a"
+      }
+    },
+    {
+      "id": "scifi-blue",
+      "name": "SciFi Blue",
+      "audience": "General audience: anyone encountering the Lab for the first time",
+      "why": "Clean white field, black text, gray for hierarchy, and #0088cc as the single accent. Reads sharp, modern, and unmistakably sci-fi.",
+      "scheme": "light",
+      "ui": {
+        "paper": "#ffffff",
+        "card": "#f8f8f8",
+        "ink": "#000000",
+        "mute": "#666666",
+        "line": "#dddddd",
+        "green": "#0088cc",
+        "leaf": "#0088cc",
+        "sun": "#0088cc",
+        "sky": "#0088cc",
+        "rust": "#0088cc",
+        "accent": "#0088cc",
+        "onaccent": "#ffffff",
+        "c1": "#0088cc",
+        "c2": "#0088cc",
+        "c3": "#0088cc",
+        "c4": "#0088cc",
+        "c5": "#0088cc"
+      },
+      "fig": {
+        "paper": "#eef2f6",
+        "ink": "#14243a",
+        "shadow": "#3a5a8c",
+        "ground": "#cfe0e3",
+        "wall0": "#e6ebf0",
+        "wall1": "#d6dfe8",
+        "wall2": "#dfe9e2",
+        "wall3": "#ece5d8",
+        "solar": "#1f3b6e",
+        "grass": "#6fa68a",
+        "leaf0": "#3f8a6a",
+        "leaf1": "#62a57f",
+        "soil": "#6b5646",
+        "water": "#2f7fc1",
+        "street": "#d4d9de",
+        "sun": "#ffcb57",
+        "crop": "#6fb06a"
       }
     }
   ]

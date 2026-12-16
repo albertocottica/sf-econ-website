@@ -24,35 +24,32 @@ if(p&&ok[p])document.documentElement.setAttribute('data-palette',p);}catch(e){}}
 <header class="top"><div class="wrap">
   <a class="logo" href="{{ '/' | rel(page.url) }}"><i>Sci-Fi</i> Economics Lab</a>
   <nav aria-label="Main">
-    <a href="{{ '/method/' | rel(page.url) }}"{% if page.url == '/method/' %} aria-current="page"{% endif %}>Our methods</a>
-    <a href="{{ '/work/' | rel(page.url) }}"{% if page.url == '/work/' %} aria-current="page"{% endif %}>Our work</a>
-    <a href="{{ '/heritage/' | rel(page.url) }}"{% if page.url == '/heritage/' %} aria-current="page"{% endif %}>Heritage</a>
-    <a href="{{ '/work/2027-01-a-new-alliance-and-a-base-in-sicily/' | rel(page.url) }}"{% if page.url == '/work/2027-01-a-new-alliance-and-a-base-in-sicily/' %} aria-current="page"{% endif %}>Messina</a>
-  <a href="{{ '/collaborate/' | rel(page.url) }}"{% if page.url == '/collaborate/' %} aria-current="page"{% endif %}>Collaborate</a>
-  <a href="{{ '/people/' | rel(page.url) }}"{% if page.url == '/people/' %} aria-current="page"{% endif %}>People</a>
-</nav>
-<details class="mnav">
-  <summary>Menu</summary>
-  <div class="mlinks">
-    <a href="{{ '/method/' | rel(page.url) }}">Our methods</a>
-    <a href="{{ '/work/' | rel(page.url) }}">Our work</a>
-    <a href="{{ '/heritage/' | rel(page.url) }}">Heritage</a>
-    <a href="{{ '/work/2027-01-a-new-alliance-and-a-base-in-sicily/' | rel(page.url) }}">Messina</a>
-    <a href="{{ '/collaborate/' | rel(page.url) }}">Collaborate</a>
-    <a href="{{ '/people/' | rel(page.url) }}">People</a>
-  </div>
+    <a href="{{ '/' | rel(page.url) }}#pillars">What we do</a>
+    <a href="{{ '/' | rel(page.url) }}#work-preview">Our work</a>
+    <a href="{{ '/' | rel(page.url) }}#offers">Work with us</a>
+    <a href="{{ '/' | rel(page.url) }}#people">People</a>
+    <a href="mailto:hello@scifieconomicslab.net" class="btn" style="padding:8px 16px;font-size:14px;margin-left:4px;">Get in touch</a>
+  </nav>
+  <details class="mnav">
+    <summary>Menu</summary>
+    <div class="mlinks">
+      <a href="{{ '/' | rel(page.url) }}#pillars">What we do</a>
+      <a href="{{ '/' | rel(page.url) }}#work-preview">Our work</a>
+      <a href="{{ '/' | rel(page.url) }}#offers">Work with us</a>
+      <a href="{{ '/' | rel(page.url) }}#people">People</a>
+      <a href="mailto:hello@scifieconomicslab.net">Get in touch</a>
+    </div>
   </details>
-  </div></header>
-  <main id="main">
+</div></header>
+<main id="main">
 {{ content | safe }}
-  </main>
+</main>
 <footer class="foot"><div class="wrap">
   <div>Sci-Fi Economics Lab · prototype v3 · all numbers in the town model are invented</div>
   <div><a href="mailto:{{ site.contact }}">{{ site.contact }}</a> · <a href="https://edgeryders.eu/t/economic-science-fiction-a-selection-of-works-and-authors/8582">Wiki</a> · <a href="https://scifiworldbuilding.netlify.app/">Witness</a> · <a href="{{ site.edgeryders }}">Edgeryders</a></div>
   <div class="pal" id="pal"></div>
 </div></footer>
-<script id="palettes-data" type="application/json">{{ palettes | json | safe }}</script>
-<script src="{{ page.url | root }}assets/js/palette.js?v={{ build }}" data-root="{{ page.url | root }}" defer></script>
+{% block palettes %}{% endblock %}
 {% block scripts %}{% endblock %}
 </body>
 </html>
