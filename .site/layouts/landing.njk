@@ -88,9 +88,9 @@ layout: base.njk
 
 {# ===== OUR COMMITMENTS — 5 pillars, vertical stack ===== #}
 <section class="pillars"><div class="wrap">
-  <h2 id="pillars">Our commitments</h2>
+  <h2 id="pillars">Five commitments to our partners</h2>
   <a name="pillars" id="pillars" class="anchor-spacer"></a>
-  <p class="pillars-sub">These are the principles that shape how we work with every place — and how we expect to be treated in return.</p>
+  <!-- COMMENTING OUT THE FOLLOWING FOR POSSIBLE FUTURE USE <p class="pillars-sub">What our partners can always expect from us</p> -->
   <div class="pillars-grid">
 
     <div class="pillar">
@@ -138,7 +138,7 @@ layout: base.njk
 
 {# ===== HOW WE WORK — 5-step flow ===== #}
 <section class="how"><div class="wrap">
-  <h2 id="how">How we work with a place</h2>
+  <h2 id="how">How we work with places and communities</h2>
   <a name="how" id="how" class="anchor-spacer"></a>
   <p class="how-intro">Our process — <em>generative ethnography</em> — combines complexity economics, speculative futures, and community-building into a cycle of imagination, testing, and choice.</p>
   <div class="flow">
@@ -150,22 +150,22 @@ layout: base.njk
     <div class="step">
       <div class="step-num">02</div>
       <h4>Model</h4>
-      <p>Credible options become computational models, rigorously simulated on a digital twin of the place.</p>
+      <p>Together, we choose options and simulate them through computer models and simple digital twins of the places we are working with.</p>
     </div>
     <div class="step">
       <div class="step-num">03</div>
       <h4>Fictionalize</h4>
-      <p>Viable options branch into stories — 2050, told through the lives of people living under those rules.</p>
+      <p>Viable options are written into science fictional stories: possible economic futures are explored through the lives of people that live in them.</p>
     </div>
     <div class="step">
       <div class="step-num">04</div>
       <h4>Deliberate</h4>
-      <p>Mayors, officials, residents make their choices. Stories go back to the community that will live them.</p>
+      <p>Mayors, officials, residents make their choices. The computers models and stories previously produced act as shared anchors to make choices everyone can be onboard with.</p>
     </div>
     <div class="step">
       <div class="step-num">05</div>
       <h4>Iterate</h4>
-      <p>Cycle by cycle, we cull dead options and help people choose the futures they want — and the roads to get there.</p>
+      <p>Cycle by cycle, we cull unviable options and help people choose the futures they want — and the roads to get there.</p>
     </div>
   </div>
 </div></section>
@@ -174,7 +174,7 @@ layout: base.njk
 <section class="offers"><div class="wrap">
   <h2 id="offers">Four ways to work with us</h2>
   <a name="offers" id="offers" class="anchor-spacer"></a>
-  <p class="offers-sub">Each format has been tried on real ground first. We don't experiment on your city — we learn from ours.</p>
+    <!-- COMMENTING OUT THE FOLLOWING FOR POSSIBLE FUTURE USE <<p class="offers-sub">Each format has been tried on real ground first. We don't experiment on your city — we learn from ours.</p> -->
   <div class="offers-grid">
 
     <div class="offer">
@@ -204,11 +204,11 @@ layout: base.njk
   </div>
 </div></section>
 
-{# ===== PROOF: WORK THAT'S ALREADY HAPPENED ===== #}
+{# ===== PREVIOUS PROTOTYPES ===== #}
 <section class="work"><div class="wrap">
-  <h2 id="work-preview">Proof: work that's already happened</h2>
+  <h2 id="work-preview">PROTOTYPES</h2>
   <a name="work-preview" id="work-preview" class="anchor-spacer"></a>
-  <p class="work-sub">Real places, real plans, invented futures. A few highlights — <a href="{{ '/work/' | rel(page.url) }}">see all our work</a>.</p>
+  <p class="work-sub">The previous work that inspired us to start the Lab. Real places, real plans, invented futures.</p>
   <div class="work-grid">
 
     <a class="work-card" href="{{ '/work/2024-05-science-fiction-economics-residency-in-messina/' | rel(page.url) }}">
@@ -233,7 +233,7 @@ layout: base.njk
     </a>
 
   </div>
-  <p style="text-align:center;margin-top:28px;"><a class="btn alt" href="{{ '/work/' | rel(page.url) }}">See all our work</a></p>
+  <p style="text-align:center;margin-top:28px;"><a class="btn alt" href="{{ '/work/' | rel(page.url) }}">All prototypes</a></p>
 </div></section>
 
 {# ===== THE TEAM ===== #}
@@ -243,19 +243,22 @@ layout: base.njk
   <div class="people-row">
     <a class="person" href="{{ '/people/alberto-cottica/' | rel(page.url) }}">
       <div class="person-avatar" style="background:var(--accent-light);color:var(--accent);">AC</div>
-      <div class="person-info"><strong>Alberto Cottica</strong><small>Economist · Edgeryders</small></div>
+      <div class="person-info"><strong>Alberto Cottica</strong><small>Political economy, place-based human development</small></div>
     </a>
     <a class="person" href="{{ '/people/j-m-applegate/' | rel(page.url) }}">
       <div class="person-avatar" style="background:var(--accent-light);color:var(--accent);">JA</div>
-      <div class="person-info"><strong>J M Applegate</strong><small>Model builder · CASAS, ASU</small></div>
+      <div class="person-info"><strong>J M Applegate</strong><small>Complexity economics, agent-based modelling</small></div>
     </a>
     <a class="person" href="{{ '/people/azzurra-spirito/' | rel(page.url) }}">
       <div class="person-avatar" style="background:var(--accent-light);color:var(--accent);">AS</div>
-      <div class="person-info"><strong>Azzurra Spirito</strong><small>Designer · transformative innovation</small></div>
+      <div class="person-info"><strong>Azzurra Spirito</strong><small>Design, futures and foresight</small></div>
     </a>
     <a class="person" href="{{ '/people/yudhanjaya-wijeratne/' | rel(page.url) }}">
       <div class="person-avatar" style="background:var(--accent-light);color:var(--accent);">YW</div>
-      <div class="person-info"><strong>Yudhanjaya Wijeratne</strong><small>Writer · data scientist</small></div>
+      <div class="person-info"><strong>Yudhanjaya Wijeratne</strong><small>Science fiction writing, data science</small></div>
+    <a class="person" href="{{ '/people/giulio-quaggiotto/' | rel(page.url) }}">
+      <div class="person-avatar" style="background:var(--accent-light);color:var(--accent);">GQ</div>
+      <div class="person-info"><small>And the mighty</small> <strong>Giulio Quaggiotto</strong><small>Mentorship, public sector innovation</small></div>
     </a>
   </div>
   <p style="text-align:center;margin-top:24px;">
