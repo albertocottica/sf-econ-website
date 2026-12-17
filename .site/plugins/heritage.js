@@ -6,10 +6,10 @@
 const { load, slugify } = require('./vault');
 
 const BRANCH_COLORS = {
-  'The Danger Zone': 'rust',
-  'The Chemical Wedding': 'sky',
-  'The Pluriversity': 'sun',
-  'The Broken Tower': 'leaf'
+  'The Danger Zone': 'green',
+  'The Chemical Wedding': 'rust',
+  'The Pluriversity': 'sky',
+  'The Broken Tower': 'sun'
 };
 
 function build() {

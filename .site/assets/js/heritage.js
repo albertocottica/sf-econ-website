@@ -18,7 +18,7 @@
   var NS = 'http://www.w3.org/2000/svg';
 
   var BRANCH_ORDER = ['The Danger Zone', 'The Chemical Wedding', 'The Pluriversity', 'The Broken Tower'];
-  var BRANCH_COLORS = { 'The Danger Zone': 'rust', 'The Chemical Wedding': 'sky', 'The Pluriversity': 'sun', 'The Broken Tower': 'leaf' };
+  var BRANCH_COLORS = { 'The Danger Zone': 'green', 'The Chemical Wedding': 'rust', 'The Pluriversity': 'sky', 'The Broken Tower': 'sun' };
   var colorOf = function (branch) { return 'var(--' + (BRANCH_COLORS[branch] || 'mute') + ')'; };
 
   function slugify(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }

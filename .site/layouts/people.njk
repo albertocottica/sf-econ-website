@@ -22,6 +22,6 @@ layout: base.njk
     {% endif %}{% endfor %}
   </div>
   {% endif %}{% endfor %}
-  {{ content | writeToUs(site.contact, page.url) | safe }}
+  {{ content | safe }}
 
 </div></section>

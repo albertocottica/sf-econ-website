@@ -33,7 +33,7 @@ layout: base.njk
     {% if repo %}<dt>Code</dt><dd><a href="{{ repo }}">{{ repo }}</a></dd>{% endif %}
   </dl>
   {% endif %}
-  <div class="body">{{ content | writeToUs(site.contact, page.url) | safe }}</div>
+  <div class="body">{{ content | safe }}</div>
   {% if thread %}<p><a href="{{ thread }}">Discuss this note on Edgeryders</a></p>{% endif %}
   {% if bl.length and not hide_backlinks %}<aside class="back"><h2 style="font-size:20px">Linked from</h2><ul>
     {% for b in bl %}<li><a href="{{ b.url | rel(page.url) }}">{{ b.title }}</a></li>{% endfor %}

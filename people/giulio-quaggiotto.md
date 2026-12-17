@@ -7,7 +7,7 @@ summary: "Public sector innovation expert and mentor"
 group: Principals
 order: 2
 headline: "Author, programmer and researcher, Kandy"
-photo: assets/people/giulio-quaggiotto.jpeg
+photo: assets/people/giulio-quaggiotto.jpg
 tags: [principal]
 ---
 
