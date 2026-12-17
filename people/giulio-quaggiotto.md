@@ -11,7 +11,7 @@ photo: assets/people/giulio-quaggiotto.jpg
 tags: [principal]
 ---
 
-Giulio Quaggiotto is a pioneer and a leading figure in the public sector innovation space worldwide. He has held senior positions at many leading organizations, including the World Bank, NESTA, Climate-KIC. He served as the first Director of Strategic Innovation at the United Nations Development Programme (UNDP). He currently holds research fellowships at the Digital Statecraft Academy and University College London's Institute for Innovation and Public Purpose.
+Giulio leads the Lab's nascent advisory board. He is a pioneer and a leading figure in the public sector innovation space worldwide. He has held senior positions at many leading organizations, including the World Bank, NESTA, Climate-KIC. He served as the first Director of Strategic Innovation at the United Nations Development Programme (UNDP). He currently holds research fellowships at the Digital Statecraft Academy and University College London's Institute for Innovation and Public Purpose.
 
 ## What they bring
 
