@@ -12,7 +12,7 @@ layout: base.njk
     </div>
     <aside class="tinfo" id="treeInfo" aria-live="polite" aria-label="About the selected node" hidden></aside>
   </div>
-  {{ content | writeToUs(site.contact, page.url) | safe }}
+  {{ content | safe }}
 </div></section>
 <script id="site-data" type="application/json">{{ { heritage: heritage } | json | safe }}</script>
 <script src="{{ page.url | root }}assets/js/heritage.js?v={{ build }}" defer data-mode="page"></script>
