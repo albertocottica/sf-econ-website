@@ -15,4 +15,4 @@ Giulio leads the Lab's nascent advisory board. He is a pioneer and a leading fig
 
 ## What they bring
 
-A decades-long experience on how innovation in development actually works; epistemic agility. And above all wisdom, friendship and generosity.
+Giulio leads the Lab's nascent advisory board. A decades-long experience on how innovation in development actually works; epistemic agility. And above all wisdom, friendship and generosity.
