@@ -3,12 +3,11 @@ title: "J M Applegate"
 type: person
 stage: sapling
 status: working
-summary: "Co-lead of the Complexity Economics Lab at Arizona State University; 
-expert in agent-based models and political economy."
+summary: "Complexity economics, agent-based modelling, political economy."
 role: "Principal"
 group: Principals
 order: 3
-headline: "Complexity economist and master modeller"
+headline: "Complexity economist, master modeller"
 photo: assets/people/j-m-applegate.jpg
 tags: [principal]
 ---

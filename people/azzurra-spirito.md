@@ -7,7 +7,7 @@ summary: "Designer and trainer in transformative innovation: system design, futu
 role: "Principal"
 group: Principals
 order: 4
-headline: "Designer and trainer in transformative innovation"
+headline: "Design, futures and foresight"
 photo: assets/people/azzurra-spirito.jpg
 tags: [principal]
 ---
