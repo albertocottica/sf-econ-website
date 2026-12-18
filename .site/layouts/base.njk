@@ -14,7 +14,7 @@
 <script>
 /* apply the saved palette before first paint */
 (function(){try{var p=new URLSearchParams(location.search).get('palette')||localStorage.getItem('lab-palette');
-if(!p&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)p='ledger';
+<!-- GET RID OF THE DARK MODE PALETTE, NOT READABLE AND DARK MODE IS OVERKILL ANYWAY if(!p&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)p='ledger'; -->
 var ok={ {% for q in palettes.palettes %}'{{ q.id }}':1{% if not loop.last %},{% endif %}{% endfor %} };
 if(p&&ok[p])document.documentElement.setAttribute('data-palette',p);}catch(e){}})();
 </script>
