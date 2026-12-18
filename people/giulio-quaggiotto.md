@@ -3,10 +3,10 @@ title: "Giulio Quaggiotto"
 type: person
 stage: evergreen
 status: working
-summary: "Public sector innovation expert and mentor"
+summary: "Public sector innovation, mentorship, instigation."
 group: Principals
 order: 2
-headline: "Public sector innovator extraordinaire. The Lab's mentor."
+headline: "Public sector innovator extraordinaire"
 photo: assets/people/giulio-quaggiotto.jpg
 tags: [principal]
 ---

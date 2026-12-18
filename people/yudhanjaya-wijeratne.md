@@ -3,11 +3,11 @@ title: "Yudhanjaya Wijeratne"
 type: person
 stage: sapling
 status: working
-summary: "Sri Lankan author, programmer and researcher in Kandy; Nebula nominee; co-founded Watchdog; builds playable simulations."
+summary: "Science fiction writing, playable simulations, digital twins."
 role: "Principal"
 group: Principals
 order: 2
-headline: "Author, programmer and researcher"
+headline: "Science fiction author, data scientist"
 photo: assets/people/yudhanjaya-wijeratne.jpg
 tags: [principal]
 ---

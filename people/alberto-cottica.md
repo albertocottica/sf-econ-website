@@ -3,11 +3,11 @@ title: "Alberto Cottica"
 type: person
 stage: sapling
 status: working
-summary: "Economist and network scientist; works on online collaboration, collective intelligence and participatory, networked organisations."
+summary: "Political economy, place-based human development, large-scale ethnography."
 role: "Principal"
 group: Principals
 order: 1
-headline: "Economist and network scientist"
+headline: "Economist, network scientist"
 photo: assets/people/alberto-cottica.jpg
 tags: [principal]
 heritage_type: "person"
