@@ -1,5 +1,5 @@
 {
-  "default": "scifi-blue",
+  "default": "civic",
   "palettes": [
     {
       "id": "civic",
@@ -18,7 +18,7 @@
         "sun": "#e8a838",
         "sky": "#2f7fc1",
         "rust": "#c9492f",
-        "accent": "#1f5f9e",
+        "accent": "#0088cc",
         "onaccent": "#fafcfe",
         "c1": "#c38326",
         "c2": "#2f7fc1",
