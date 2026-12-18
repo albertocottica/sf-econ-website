@@ -7,7 +7,7 @@ summary: "Economist and network scientist; works on online collaboration, collec
 role: "Principal"
 group: Principals
 order: 1
-headline: "Economist and network scientist, Edgeryders"
+headline: "Economist and network scientist"
 photo: assets/people/alberto-cottica.jpg
 tags: [principal]
 heritage_type: "person"
@@ -21,7 +21,7 @@ nominated_by: ["alberto"]
 heritage_status: "agreed"
 ---
 
-Alberto Cottica is an economist and network scientist. He specialises in online collaboration, collective intelligence and participatory, networked organisations. He has worked for the United Nations Development Programme, the Council of Europe, and Italy's Ministry of economic development. He cofounded the research collective Edgeryders and Spaghetti Open Data, Italy's first open data community. His [[work/2017-01-network-papers-on-online-communities|recent research]] looks at online communities as networks that can be read as data. He used to be a rock musician, but is trying to quit. 
+Alberto Cottica is an economist and network scientist. He specialises in online collaboration, collective intelligence and participatory, networked organisations. He has worked for the United Nations Development Programme, the Council of Europe, and Italy's Ministry of economic development. He cofounded the research collective [Edgeryders](https://edgeryders.org) and Spaghetti Open Data, Italy's first open data community. His [[work/2017-01-network-papers-on-online-communities|recent research]] looks at online communities as networks that can be read as data. He used to be a fairly famous [punk-folk musician](https://it.wikipedia.org/wiki/Alberto_Cottica), but is trying to quit. 
 
 ## What they bring
 

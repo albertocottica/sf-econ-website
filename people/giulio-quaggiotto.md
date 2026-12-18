@@ -6,7 +6,7 @@ status: working
 summary: "Public sector innovation expert and mentor"
 group: Principals
 order: 2
-headline: "Author, programmer and researcher, Kandy"
+headline: "Public sector innovator extraordinaire. The Lab's mentor."
 photo: assets/people/giulio-quaggiotto.jpg
 tags: [principal]
 ---

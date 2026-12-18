@@ -7,12 +7,12 @@ summary: "Sri Lankan author, programmer and researcher in Kandy; Nebula nominee;
 role: "Principal"
 group: Principals
 order: 2
-headline: "Author, programmer and researcher, Kandy"
+headline: "Author, programmer and researcher"
 photo: assets/people/yudhanjaya-wijeratne.jpg
 tags: [principal]
 ---
 
-Yudhanjaya Wijeratne is a Sri Lankan science fiction author, programmer and researcher based in Kandy, who also writes fantasy as Victor Konara (about, press). He originated the Witness world. His debut novel Numbercaste appeared in 2017, The Salvage Crew in 2020 (a Washington Post and Audible bestseller), and the series continued with Pilgrim Machines in 2024 and Choir of Hatred in 2025. His short fiction has appeared in Wired and the Big Book of Cyberpunk, and he has had commissions from the Lancet and the Financial Times.
+Yudhanjaya Wijeratne is a Sri Lankan science fiction author, programmer and researcher based in Kandy, who also writes fantasy as Victor Konara. Architect of the [Witness open source world](https://witness.scifieconomicslab.net). His debut novel Numbercaste appeared in 2017, The Salvage Crew in 2020 (a Washington Post and Audible bestseller), and the series continued with Pilgrim Machines in 2024 and Choir of Hatred in 2025. His short fiction has appeared in Wired and the Big Book of Cyberpunk, and he has had commissions from the Lancet and the Financial Times.
 
 He co-founded Watchdog Sri Lanka in 2019 and has served as its CEO. It was relaunched in January 2022 as an open-source intelligence collective, and Reuters used its data to map the 2022 protests. Before that he was founding editor of the technology publication Readme.LK (2014 to 2016), worked in technical writing and early data science at WSO2 (2016 to 2017) and did computational social science and machine learning research at LIRNEasia (2017 to 2020). He co-founded the compliance software company Dossiers in 2022 and exited in 2025.
 
